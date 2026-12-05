@@ -41,6 +41,7 @@ class RubyBot(commands.Bot):
         await self.load_extension("avatar")
         await self.load_extension("status")
         await self.load_extension("whois")
+        await self.load_extension("dm")
         
         # Sync slash commands globally
         await self.tree.sync()
